@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hébergement | UATM GASA FORMATION</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .chambre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+        .chambre-card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;transition:all 0.3s}
+        .chambre-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(0,0,0,0.1);border-color:transparent}
+        .chambre-header{padding:28px 28px 0}
+        .chambre-badge{display:inline-block;font-size:0.7rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#2563eb;background:#eff6ff;padding:4px 14px;border-radius:50px;margin-bottom:14px}
+        .chambre-card h3{font-size:1.1rem;font-weight:700;color:#1a1a2e;margin-bottom:8px}
+        .chambre-price{font-size:1.6rem;font-weight:700;color:#2563eb;font-family:'Playfair Display',serif;margin-bottom:4px}
+        .chambre-price span{font-size:0.8rem;font-weight:400;color:#6b7280;font-family:'Poppins',sans-serif}
+        .chambre-desc{padding:14px 28px;font-size:0.9rem;color:#6b7280;line-height:1.8;font-weight:300}
+        .chambre-features{padding:0 28px 24px}
+        .chambre-features ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+        .chambre-features li{font-size:0.88rem;color:#4b5563;display:flex;align-items:center;gap:10px;font-weight:300}
+        .chambre-features li::before{content:'✓';color:#2563eb;font-weight:700;font-size:0.85rem;flex-shrink:0}
+        .equipement-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+        .equip-item{background:#f8faff;border:1px solid #dbeafe;border-radius:10px;padding:20px;text-align:center;transition:all 0.3s}
+        .equip-item:hover{background:#eff6ff;border-color:#2563eb}
+        .equip-icon{font-size:1.8rem;margin-bottom:10px}
+        .equip-item h4{font-size:0.88rem;font-weight:600;color:#1a1a2e;margin-bottom:4px}
+        .equip-item p{font-size:0.8rem;color:#6b7280;font-weight:300;line-height:1.5}
+        .reglement-list{display:flex;flex-direction:column;gap:14px;max-width:700px;margin:0 auto}
+        .reglement-item{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:18px 22px}
+        .reg-icon{font-size:1.3rem;flex-shrink:0;margin-top:2px}
+        .reglement-item h4{font-size:0.92rem;font-weight:600;color:#1a1a2e;margin-bottom:4px}
+        .reglement-item p{font-size:0.86rem;color:#6b7280;font-weight:300;line-height:1.7}
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">UATM <span>GASA</span> FORMATION</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="facultes.html">Facultés</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="recherche.html">Recherche</a></li>
+            <li><a href="hebergement.html">Hébergement</a></li>
+            <li><a href="actualites.html">Actualités</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <div class="badge">Vie sur le campus</div>
+    <h1>Hébergement</h1>
+    <p style="color:rgba(255,255,255,0.65);margin-top:14px;font-size:0.95rem;font-weight:300;max-width:520px;text-align:center">Un cadre de vie sécurisé et confortable pour vous concentrer sur vos études</p>
+</section>
+
+<section class="stats-section">
+    <div class="stats-grid">
+        <div class="stat-item fade"><h3>3</h3><p>Résidences universitaires</p></div>
+        <div class="stat-item fade"><h3>420</h3><p>Lits disponibles</p></div>
+        <div class="stat-item fade"><h3>24h/24</h3><p>Sécurité sur le campus</p></div>
+        <div class="stat-item fade"><h3>100%</h3><p>WiFi dans les résidences</p></div>
+    </div>
+</section>
+
+<!-- RÉSIDENCES -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Logements</span>
+        <h2>Nos Résidences</h2>
+        <div class="underline"></div>
+        <p>Trois options adaptées à tous les profils et budgets d'étudiants</p>
+    </div>
+    <div class="chambre-grid">
+        <div class="chambre-card fade">
+            <div class="chambre-header">
+                <div class="chambre-badge">Économique</div>
+                <h3>Chambre Partagée</h3>
+                <div class="chambre-price">25 000 <span>FCFA / mois</span></div>
+            </div>
+            <div class="chambre-desc">Idéale pour les étudiants souhaitant une solution abordable. Chambre pour 2 occupants avec espaces communs partagés.</div>
+            <div class="chambre-features">
+                <ul>
+                    <li>2 lits individuels avec literie</li>
+                    <li>2 bureaux de travail</li>
+                    <li>Armoires sécurisées personnelles</li>
+                    <li>Salle de bain commune (1 pour 4 chambres)</li>
+                    <li>WiFi haut débit inclus</li>
+                    <li>Accès cuisine commune équipée</li>
+                </ul>
+            </div>
+        </div>
+        <div class="chambre-card fade">
+            <div class="chambre-header">
+                <div class="chambre-badge">Standard</div>
+                <h3>Chambre Simple</h3>
+                <div class="chambre-price">42 000 <span>FCFA / mois</span></div>
+            </div>
+            <div class="chambre-desc">Chambre individuelle pour plus d'intimité et de confort. Idéale pour les étudiants en Master ou Doctorat.</div>
+            <div class="chambre-features">
+                <ul>
+                    <li>Lit double avec literie de qualité</li>
+                    <li>Bureau ergonomique et étagères</li>
+                    <li>Salle de bain privative</li>
+                    <li>Climatisation</li>
+                    <li>WiFi haut débit et prise TV</li>
+                    <li>Ménage hebdomadaire inclus</li>
+                </ul>
+            </div>
+        </div>
+        <div class="chambre-card fade">
+            <div class="chambre-header">
+                <div class="chambre-badge">Premium</div>
+                <h3>Studio Équipé</h3>
+                <div class="chambre-price">68 000 <span>FCFA / mois</span></div>
+            </div>
+            <div class="chambre-desc">Studio entièrement équipé offrant une autonomie complète. Conçu pour les chercheurs et étudiants en fin de cursus.</div>
+            <div class="chambre-features">
+                <ul>
+                    <li>Espace nuit et espace travail séparés</li>
+                    <li>Kitchenette équipée (réfrigérateur, plaques)</li>
+                    <li>Salle de bain privative avec baignoire</li>
+                    <li>Climatisation + ventilateur de plafond</li>
+                    <li>Fibre optique dédiée + TV câble</li>
+                    <li>Ménage 2x/semaine inclus</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ÉQUIPEMENTS -->
+<section style="background:#f8faff">
+    <div class="section-title center">
+        <span class="section-label">Infrastructures</span>
+        <h2>Équipements du Campus</h2>
+        <div class="underline"></div>
+        <p>Tout ce dont vous avez besoin pour étudier et vivre dans les meilleures conditions</p>
+    </div>
+    <div class="equipement-grid">
+        <div class="equip-item fade">
+            <div class="equip-icon">🍽️</div>
+            <h4>Restaurant universitaire</h4>
+            <p>3 repas par jour, 7j/7, avec menu varié et équilibré à tarifs étudiants</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">📚</div>
+            <h4>Bibliothèque 24h</h4>
+            <p>50 000 ouvrages, accès aux revues scientifiques numériques, salles de travail</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">🏋️</div>
+            <h4>Salle de sport</h4>
+            <p>Équipements de musculation, cours collectifs et terrain multisports extérieur</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">🩺</div>
+            <h4>Infirmerie</h4>
+            <p>Soins de première urgence, permanence médicale et suivi psychologique</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">🚌</div>
+            <h4>Navettes campus</h4>
+            <p>Service de transport vers le centre-ville et les zones résidentielles de Cotonou</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">🛒</div>
+            <h4>Espace commercial</h4>
+            <p>Mini-marché, reprographie, café et services de proximité sur le campus</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">🔒</div>
+            <h4>Sécurité 24h/24</h4>
+            <p>Agents de sécurité, vidéosurveillance et contrôle d'accès par badge</p>
+        </div>
+        <div class="equip-item fade">
+            <div class="equip-icon">🌐</div>
+            <h4>Espace numérique</h4>
+            <p>Salles informatiques avec 200 postes, imprimantes 3D et équipements spécialisés</p>
+        </div>
+    </div>
+</section>
+
+<!-- RÈGLEMENT -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Règles de vie</span>
+        <h2>Règlement des Résidences</h2>
+        <div class="underline"></div>
+        <p>Pour garantir le bien-être et la sérénité de tous les résidents</p>
+    </div>
+    <div class="reglement-list">
+        <div class="reglement-item fade">
+            <div class="reg-icon">🕙</div>
+            <div>
+                <h4>Horaires de silence</h4>
+                <p>Le calme est obligatoire de 22h à 6h du matin. Les activités bruyantes (musique, rassemblements) doivent se tenir dans les espaces communs dédiés avant 22h.</p>
+            </div>
+        </div>
+        <div class="reglement-item fade">
+            <div class="reg-icon">👥</div>
+            <div>
+                <h4>Visiteurs</h4>
+                <p>Les visites sont autorisées de 8h à 20h. Les visiteurs doivent s'enregistrer à l'accueil et ne peuvent pas accéder aux chambres sans accompagnement du résident.</p>
+            </div>
+        </div>
+        <div class="reglement-item fade">
+            <div class="reg-icon">🧹</div>
+            <div>
+                <h4>Propreté et entretien</h4>
+                <p>Chaque résident est responsable de la propreté de sa chambre et de sa zone dans les espaces communs. Les dégâts matériels sont à la charge du résident concerné.</p>
+            </div>
+        </div>
+        <div class="reglement-item fade">
+            <div class="reg-icon">🚭</div>
+            <div>
+                <h4>Interdictions strictes</h4>
+                <p>Il est strictement interdit de fumer dans les bâtiments, de détenir de l'alcool ou des substances illicites. Tout manquement entraîne une procédure disciplinaire.</p>
+            </div>
+        </div>
+        <div class="reglement-item fade">
+            <div class="reg-icon">💳</div>
+            <div>
+                <h4>Paiement du loyer</h4>
+                <p>Le loyer mensuel est dû avant le 5 de chaque mois. Après 15 jours de retard, des pénalités s'appliquent. Passé 30 jours, la résiliation du contrat est automatique.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DEMANDE DE LOGEMENT -->
+<section style="background:#f8faff">
+    <div class="section-title center">
+        <span class="section-label">Réservation</span>
+        <h2>Demander un Logement</h2>
+        <div class="underline"></div>
+        <p>Complétez ce formulaire pour soumettre votre demande de logement en résidence universitaire</p>
+    </div>
+    <form class="contact-wrap" id="form-hebergement">
+        <div class="form-row">
+            <div class="field"><input type="text" placeholder="Nom et prénom" required></div>
+            <div class="field"><input type="email" placeholder="Adresse email" required></div>
+        </div>
+        <div class="form-row">
+            <div class="field"><input type="text" placeholder="Filière et niveau d'études" required></div>
+            <div class="field"><input type="text" placeholder="Numéro de téléphone"></div>
+        </div>
+        <div class="field">
+            <select style="width:100%;padding:13px 16px;border:1px solid #d1d5db;border-radius:8px;outline:none;font-family:'Poppins',sans-serif;font-size:0.92rem;color:#1a1a2e;background:#ffffff;transition:border 0.2s;appearance:none" required>
+                <option value="" disabled selected>Choisir un type de logement</option>
+                <option>Chambre Partagée — 25 000 FCFA/mois</option>
+                <option>Chambre Simple — 42 000 FCFA/mois</option>
+                <option>Studio Équipé — 68 000 FCFA/mois</option>
+            </select>
+        </div>
+        <div class="field"><textarea rows="4" placeholder="Informations complémentaires (date d'arrivée souhaitée, besoins particuliers...)"></textarea></div>
+        <button type="submit">Soumettre la demande</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 <strong>UATM GASA FORMATION</strong> — Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+(function(){
+    var form = document.getElementById('form-hebergement');
+    if(form){
+        form.addEventListener('submit', function(e){
+            e.preventDefault();
+            var btn = form.querySelector('button[type="submit"]');
+            btn.textContent = '✓ Demande envoyée avec succès !';
+            btn.style.background = '#16a34a';
+            btn.disabled = true;
+            setTimeout(function(){
+                btn.textContent = 'Soumettre la demande';
+                btn.style.background = '';
+                btn.disabled = false;
+                form.reset();
+            }, 4000);
+        });
+    }
+})();
+</script>
+</body>
+</html>

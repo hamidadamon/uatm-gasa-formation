@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil | UATM GASA FORMATION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">UATM <span>GASA</span> FORMATION</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="facultes.html">Facultés</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="recherche.html">Recherche</a></li>
+            <li><a href="hebergement.html">Hébergement</a></li>
+            <li><a href="actualites.html">Actualités</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <div class="hero-badge">Université d'Excellence — Bénin</div>
+        <h1>Bienvenue à <span>UATM GASA</span><br>FORMATION</h1>
+        <p>Un établissement universitaire moderne dédié à l'innovation technologique, la recherche scientifique et la formation d'excellence.</p>
+        <div class="hero-btns">
+            <a href="admissions.html" class="btn-primary">Demander une admission</a>
+            <a href="facultes.html" class="btn-secondary">Découvrir nos facultés</a>
+        </div>
+    </div>
+</section>
+
+<!-- PRESENTATION -->
+<section class="presentation">
+    <div class="pres-container">
+        <div class="pres-text">
+            <div class="section-title">
+                <span class="section-label">À propos</span>
+                <h2>Qui sommes-nous ?</h2>
+                <div class="underline"></div>
+            </div>
+            <p class="lead">UATM GASA FORMATION est un établissement universitaire spécialisé dans les sciences informatiques, les technologies numériques et la recherche appliquée.</p>
+            <p>Notre mission est de former des étudiants compétents, innovants et capables de répondre aux défis technologiques modernes.</p>
+            <p>Depuis notre fondation, nous accompagnons chaque étudiant vers l'excellence professionnelle dans un environnement stimulant et bienveillant.</p>
+            <a href="admissions.html" class="btn-primary" style="margin-top:10px;display:inline-block">Rejoindre l'université</a>
+        </div>
+        <div class="pres-img">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200&auto=format&fit=crop" alt="Campus UATM GASA FORMATION">
+        </div>
+    </div>
+</section>
+
+<!-- STATISTIQUES -->
+<section class="stats-section">
+    <div class="stats-grid">
+        <div class="stat-item fade"><h3>2500+</h3><p>Étudiants inscrits</p></div>
+        <div class="stat-item fade"><h3>18</h3><p>Bureaux administratifs</p></div>
+        <div class="stat-item fade"><h3>12</h3><p>Laboratoires actifs</p></div>
+        <div class="stat-item fade"><h3>95%</h3><p>Taux d'insertion</p></div>
+    </div>
+</section>
+
+<!-- FACULTES -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Formation</span>
+        <h2>Nos Facultés</h2>
+        <div class="underline"></div>
+        <p>Des filières d'excellence pour préparer les professionnels de demain</p>
+    </div>
+    <div class="cards-grid">
+        <div class="card fade">
+            <div class="card-icon">💻</div>
+            <h3>Informatique</h3>
+            <p>Développement logiciel, génie informatique, cybersécurité et administration des réseaux.</p>
+        </div>
+        <div class="card fade">
+            <div class="card-icon">📡</div>
+            <h3>Télécommunications</h3>
+            <p>Systèmes de communication, infrastructures réseau et technologies sans fil 5G.</p>
+        </div>
+        <div class="card fade">
+            <div class="card-icon">📊</div>
+            <h3>Gestion</h3>
+            <p>Management moderne, entrepreneuriat numérique et gestion des organisations.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ACTUALITES -->
+<section class="news-section">
+    <div class="section-title center">
+        <span class="section-label">Actualités</span>
+        <h2>Dernières Nouvelles</h2>
+        <div class="underline"></div>
+    </div>
+    <div class="news-grid">
+        <div class="news-card fade">
+            <span class="news-tag">Événement</span>
+            <h3>Conférence IA 2026</h3>
+            <p>Une conférence internationale sur l'intelligence artificielle se tiendra au sein de l'université.</p>
+        </div>
+        <div class="news-card fade">
+            <span class="news-tag">Admissions</span>
+            <h3>Ouverture des admissions</h3>
+            <p>Les inscriptions pour l'année académique 2026 sont officiellement ouvertes.</p>
+        </div>
+        <div class="news-card fade">
+            <span class="news-tag">Infrastructure</span>
+            <h3>Nouveau laboratoire réseau</h3>
+            <p>UATM GASA FORMATION inaugure un laboratoire dédié aux infrastructures réseau et aux technologies 5G.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Contact</span>
+        <h2>Contactez-nous</h2>
+        <div class="underline"></div>
+        <p>Notre équipe est disponible pour répondre à toutes vos questions</p>
+    </div>
+    <form class="contact-wrap">
+        <div class="form-row">
+            <div class="field"><input type="text" placeholder="Votre nom complet" required></div>
+            <div class="field"><input type="email" placeholder="Votre adresse email" required></div>
+        </div>
+        <div class="field"><input type="text" placeholder="Objet du message"></div>
+        <div class="field"><textarea rows="5" placeholder="Votre message..."></textarea></div>
+        <button type="submit">Envoyer le message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 <strong>UATM GASA FORMATION</strong> — Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recherche | UATM GASA FORMATION</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .labo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+        .labo-card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:32px;transition:all 0.3s;position:relative;overflow:hidden}
+        .labo-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:#2563eb;border-radius:4px 0 0 4px}
+        .labo-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.09);border-color:transparent}
+        .labo-header{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+        .labo-icon{width:50px;height:50px;background:#eff6ff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+        .labo-header h3{font-size:1.02rem;font-weight:600;color:#1a1a2e;line-height:1.35}
+        .labo-card p{font-size:0.9rem;color:#6b7280;line-height:1.85;font-weight:300;margin-bottom:16px}
+        .labo-tags{display:flex;flex-wrap:wrap;gap:8px}
+        .tag{font-size:0.72rem;font-weight:500;color:#2563eb;background:#eff6ff;padding:4px 12px;border-radius:50px}
+        .axe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+        .axe-item{background:#f8faff;border-radius:10px;padding:24px;border:1px solid #dbeafe}
+        .axe-item h4{font-size:0.95rem;font-weight:600;color:#1a1a2e;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+        .axe-item p{font-size:0.88rem;color:#6b7280;line-height:1.8;font-weight:300}
+        .partenaires-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+        .partenaire-card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:24px;text-align:center;transition:all 0.3s}
+        .partenaire-card:hover{border-color:#2563eb;background:#f8faff}
+        .partenaire-card .p-icon{font-size:2rem;margin-bottom:12px}
+        .partenaire-card h4{font-size:0.9rem;font-weight:600;color:#1a1a2e;margin-bottom:6px}
+        .partenaire-card p{font-size:0.82rem;color:#6b7280;font-weight:300}
+        .publi-list{display:flex;flex-direction:column;gap:16px}
+        .publi-item{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:22px 26px;display:flex;align-items:flex-start;gap:18px;transition:all 0.3s}
+        .publi-item:hover{border-color:#2563eb;background:#f8faff}
+        .publi-year{background:#1a1a2e;color:#60a5fa;font-size:0.75rem;font-weight:700;padding:6px 12px;border-radius:6px;white-space:nowrap;margin-top:2px}
+        .publi-info h4{font-size:0.95rem;font-weight:600;color:#1a1a2e;margin-bottom:6px;line-height:1.4}
+        .publi-info p{font-size:0.85rem;color:#6b7280;font-weight:300}
+        .publi-info .auteurs{font-size:0.82rem;color:#2563eb;font-weight:500;margin-top:4px}
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">UATM <span>GASA</span> FORMATION</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="facultes.html">Facultés</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="recherche.html">Recherche</a></li>
+            <li><a href="hebergement.html">Hébergement</a></li>
+            <li><a href="actualites.html">Actualités</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <div class="badge">Science & Innovation</div>
+    <h1>Recherche</h1>
+    <p style="color:rgba(255,255,255,0.65);margin-top:14px;font-size:0.95rem;font-weight:300;max-width:520px;text-align:center">Une recherche appliquée au service du développement technologique du Bénin et de l'Afrique</p>
+</section>
+
+<section class="stats-section">
+    <div class="stats-grid">
+        <div class="stat-item fade"><h3>12</h3><p>Laboratoires actifs</p></div>
+        <div class="stat-item fade"><h3>48</h3><p>Chercheurs permanents</p></div>
+        <div class="stat-item fade"><h3>130+</h3><p>Publications scientifiques</p></div>
+        <div class="stat-item fade"><h3>7</h3><p>Partenariats internationaux</p></div>
+    </div>
+</section>
+
+<!-- LABORATOIRES -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Infrastructures</span>
+        <h2>Nos Laboratoires</h2>
+        <div class="underline"></div>
+        <p>Des équipements modernes pour des travaux de recherche de haut niveau</p>
+    </div>
+    <div class="labo-grid">
+        <div class="labo-card fade">
+            <div class="labo-header">
+                <div class="labo-icon">🤖</div>
+                <h3>Laboratoire IA & Machine Learning</h3>
+            </div>
+            <p>Dédié au développement de modèles d'apprentissage automatique appliqués aux problématiques africaines : agriculture de précision, santé connectée et finance inclusive.</p>
+            <div class="labo-tags">
+                <span class="tag">Deep Learning</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Vision par ordinateur</span>
+            </div>
+        </div>
+        <div class="labo-card fade">
+            <div class="labo-header">
+                <div class="labo-icon">🔐</div>
+                <h3>Laboratoire Cybersécurité</h3>
+            </div>
+            <p>Recherches sur la sécurisation des infrastructures critiques, la détection d'intrusions et la cryptographie appliquée aux systèmes de paiement mobile en Afrique.</p>
+            <div class="labo-tags">
+                <span class="tag">Cryptographie</span>
+                <span class="tag">Pentest</span>
+                <span class="tag">Forensic numérique</span>
+            </div>
+        </div>
+        <div class="labo-card fade">
+            <div class="labo-header">
+                <div class="labo-icon">📡</div>
+                <h3>Laboratoire Réseaux & 5G</h3>
+            </div>
+            <p>Études sur le déploiement des réseaux 5G en contexte africain, l'optimisation des infrastructures télécom et les solutions de connectivité pour les zones rurales.</p>
+            <div class="labo-tags">
+                <span class="tag">5G/LTE</span>
+                <span class="tag">IoT</span>
+                <span class="tag">Edge Computing</span>
+            </div>
+        </div>
+        <div class="labo-card fade">
+            <div class="labo-header">
+                <div class="labo-icon">⚡</div>
+                <h3>Laboratoire Systèmes Embarqués</h3>
+            </div>
+            <p>Conception de systèmes embarqués basse consommation pour les applications en énergies renouvelables, la domotique et les équipements médicaux portables.</p>
+            <div class="labo-tags">
+                <span class="tag">FPGA</span>
+                <span class="tag">Microcontrôleurs</span>
+                <span class="tag">Temps réel</span>
+            </div>
+        </div>
+        <div class="labo-card fade">
+            <div class="labo-header">
+                <div class="labo-icon">📊</div>
+                <h3>Laboratoire Data Science</h3>
+            </div>
+            <p>Analyse de grandes masses de données socio-économiques pour appuyer les politiques publiques et soutenir l'entrepreneuriat data-driven au Bénin.</p>
+            <div class="labo-tags">
+                <span class="tag">Big Data</span>
+                <span class="tag">Visualisation</span>
+                <span class="tag">Statistiques</span>
+            </div>
+        </div>
+        <div class="labo-card fade">
+            <div class="labo-header">
+                <div class="labo-icon">🌱</div>
+                <h3>Laboratoire Tech & Développement</h3>
+            </div>
+            <p>Axé sur l'impact social de la technologie : e-gouvernance, agriculture numérique, fintech et solutions innovantes pour les marchés émergents africains.</p>
+            <div class="labo-tags">
+                <span class="tag">Fintech</span>
+                <span class="tag">E-gouvernance</span>
+                <span class="tag">AgriTech</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- AXES DE RECHERCHE -->
+<section style="background:#f8faff">
+    <div class="section-title center">
+        <span class="section-label">Priorités</span>
+        <h2>Axes de Recherche Prioritaires</h2>
+        <div class="underline"></div>
+        <p>Nos thématiques de recherche alignées sur les enjeux du continent africain</p>
+    </div>
+    <div class="axe-grid">
+        <div class="axe-item fade">
+            <h4><span>🏥</span> Santé numérique</h4>
+            <p>Développement d'outils de télémédecine, de diagnostic assisté par IA et de systèmes d'information hospitaliers adaptés aux réalités locales.</p>
+        </div>
+        <div class="axe-item fade">
+            <h4><span>🌾</span> Agriculture connectée</h4>
+            <p>Capteurs IoT, drones de surveillance agricole et systèmes d'aide à la décision pour améliorer les rendements et réduire les pertes post-récolte.</p>
+        </div>
+        <div class="axe-item fade">
+            <h4><span>💰</span> Finance numérique</h4>
+            <p>Sécurité des transactions mobiles, blockchain appliquée aux transferts d'argent et systèmes de micro-crédit algorithmique.</p>
+        </div>
+        <div class="axe-item fade">
+            <h4><span>🏙️</span> Smart Cities</h4>
+            <p>Gestion intelligente des réseaux électriques, de l'eau et des transports urbains dans les villes béninoises en pleine expansion.</p>
+        </div>
+        <div class="axe-item fade">
+            <h4><span>🎓</span> EdTech</h4>
+            <p>Plateformes d'apprentissage adaptatif, outils d'évaluation automatisée et solutions de formation à distance pour l'éducation en Afrique.</p>
+        </div>
+        <div class="axe-item fade">
+            <h4><span>🌍</span> Environnement & Énergie</h4>
+            <p>Systèmes embarqués pour le suivi environnemental, micro-grids solaires intelligents et solutions de gestion de l'énergie décentralisée.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PUBLICATIONS RECENTES -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Travaux</span>
+        <h2>Publications Récentes</h2>
+        <div class="underline"></div>
+        <p>Sélection de travaux publiés par nos chercheurs dans des revues internationales</p>
+    </div>
+    <div class="publi-list">
+        <div class="publi-item fade">
+            <span class="publi-year">2026</span>
+            <div class="publi-info">
+                <h4>Détection de fraudes dans les systèmes de mobile money par apprentissage automatique</h4>
+                <p>Journal of African Digital Finance, Vol. 8, pp. 112–127</p>
+                <div class="auteurs">Dr. K. Agossou, Pr. M. Hounsou, A. Dossou</div>
+            </div>
+        </div>
+        <div class="publi-item fade">
+            <span class="publi-year">2026</span>
+            <div class="publi-info">
+                <h4>Optimisation du déploiement 5G en milieu tropical : contraintes et solutions</h4>
+                <p>IEEE Transactions on Network and Service Management, Vol. 23, No. 2</p>
+                <div class="auteurs">Pr. R. Tchakondé, Dr. N. Amoussou</div>
+            </div>
+        </div>
+        <div class="publi-item fade">
+            <span class="publi-year">2025</span>
+            <div class="publi-info">
+                <h4>Système de diagnostic de la malnutrition infantile par vision par ordinateur</h4>
+                <p>ACM SIGCHI Conference on Human Factors in Computing Systems</p>
+                <div class="auteurs">Dr. F. Biaou, Pr. O. Gbenou, C. Sossou</div>
+            </div>
+        </div>
+        <div class="publi-item fade">
+            <span class="publi-year">2025</span>
+            <div class="publi-info">
+                <h4>Modèle prédictif de rendement agricole basé sur des données satellitaires et IoT</h4>
+                <p>Computers and Electronics in Agriculture, Vol. 210</p>
+                <div class="auteurs">Dr. H. Loko, Pr. S. Azonhoumon</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PARTENAIRES -->
+<section style="background:#f8faff">
+    <div class="section-title center">
+        <span class="section-label">Collaboration</span>
+        <h2>Partenaires de Recherche</h2>
+        <div class="underline"></div>
+        <p>Nous collaborons avec des institutions académiques et industrielles de renommée</p>
+    </div>
+    <div class="partenaires-grid">
+        <div class="partenaire-card fade">
+            <div class="p-icon">🇧🇯</div>
+            <h4>Université d'Abomey-Calavi</h4>
+            <p>Partenariat académique national depuis 2021</p>
+        </div>
+        <div class="partenaire-card fade">
+            <div class="p-icon">🇫🇷</div>
+            <h4>Université Paris-Saclay</h4>
+            <p>Co-encadrement de thèses en IA et réseaux</p>
+        </div>
+        <div class="partenaire-card fade">
+            <div class="p-icon">🇨🇦</div>
+            <h4>Polytechnique Montréal</h4>
+            <p>Échanges de chercheurs et projets communs</p>
+        </div>
+        <div class="partenaire-card fade">
+            <div class="p-icon">🌍</div>
+            <h4>Union Africaine – AUDA</h4>
+            <p>Programme de recherche pour l'Agenda 2063</p>
+        </div>
+        <div class="partenaire-card fade">
+            <div class="p-icon">🏢</div>
+            <h4>MTN Bénin</h4>
+            <p>R&D sur les réseaux télécoms et la fintech</p>
+        </div>
+        <div class="partenaire-card fade">
+            <div class="p-icon">🌐</div>
+            <h4>OIF – Agence universitaire</h4>
+            <p>Bourses de mobilité et projets francophones</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <strong>UATM GASA FORMATION</strong> — Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

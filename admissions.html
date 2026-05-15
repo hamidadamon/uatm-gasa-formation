@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | UATM GASA FORMATION</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:steps}
+        .step-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:32px 24px;position:relative;transition:all 0.3s}
+        .step-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.08);border-color:transparent}
+        .step-num{width:44px;height:44px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1rem;margin-bottom:20px;font-family:'Poppins',sans-serif}
+        .step-card h3{font-size:1rem;font-weight:600;color:#1a1a2e;margin-bottom:10px}
+        .step-card p{font-size:0.9rem;color:#6b7280;line-height:1.8;font-weight:300}
+        .docs-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:0}
+        .doc-item{background:#f8faff;border:1px solid #dbeafe;border-radius:10px;padding:18px 20px;display:flex;align-items:flex-start;gap:14px}
+        .doc-icon{font-size:1.4rem;flex-shrink:0;margin-top:2px}
+        .doc-item h4{font-size:0.9rem;font-weight:600;color:#1a1a2e;margin-bottom:4px}
+        .doc-item p{font-size:0.83rem;color:#6b7280;font-weight:300;line-height:1.6}
+        .niveau-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+        .niveau-card{border-radius:12px;padding:28px;border:1px solid #e5e7eb;background:#fff;transition:all 0.3s}
+        .niveau-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.08)}
+        .niveau-badge{display:inline-block;font-size:0.68rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#2563eb;background:#eff6ff;padding:4px 14px;border-radius:50px;margin-bottom:16px}
+        .niveau-card h3{font-size:1.05rem;font-weight:600;color:#1a1a2e;margin-bottom:10px}
+        .niveau-card p{font-size:0.9rem;color:#6b7280;line-height:1.8;font-weight:300}
+        .frais-table{width:100%;border-collapse:collapse;margin-top:0;font-size:0.91rem}
+        .frais-table th{background:#1a1a2e;color:#fff;padding:14px 20px;text-align:left;font-weight:500;font-size:0.83rem;letter-spacing:0.3px}
+        .frais-table td{padding:14px 20px;border-bottom:1px solid #f0f0f0;color:#4b5563}
+        .frais-table tr:hover td{background:#f8faff}
+        .frais-table .prix{font-weight:600;color:#2563eb}
+        .note-box{background:#eff6ff;border-left:4px solid #2563eb;border-radius:0 8px 8px 0;padding:16px 20px;margin-top:28px;font-size:0.88rem;color:#1e40af;font-weight:400;line-height:1.7}
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">UATM <span>GASA</span> FORMATION</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="facultes.html">Facultés</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="recherche.html">Recherche</a></li>
+            <li><a href="hebergement.html">Hébergement</a></li>
+            <li><a href="actualites.html">Actualités</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <div class="badge">Candidature</div>
+    <h1>Admissions 2026</h1>
+    <p style="color:rgba(255,255,255,0.65);margin-top:14px;font-size:0.95rem;font-weight:300;max-width:520px;text-align:center">Les inscriptions pour l'année académique 2026–2027 sont officiellement ouvertes</p>
+</section>
+
+<!-- NIVEAUX D'ENTRÉE -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Prérequis</span>
+        <h2>Niveaux d'entrée acceptés</h2>
+        <div class="underline"></div>
+        <p>Nous accueillons des candidats à différents niveaux selon la filière choisie</p>
+    </div>
+    <div class="niveau-grid">
+        <div class="niveau-card fade">
+            <div class="niveau-badge">Bac +0</div>
+            <h3>BTS & Licences Pro</h3>
+            <p>Ouvert aux titulaires du Baccalauréat série C, D, E ou équivalent. Accès direct en 1re année de BTS ou Licence Professionnelle.</p>
+        </div>
+        <div class="niveau-card fade">
+            <div class="niveau-badge">Bac +2 / +3</div>
+            <h3>Licences & Passerelles</h3>
+            <p>Candidats titulaires d'un BTS, DUT ou d'une Licence 1/2 peuvent intégrer en 2e ou 3e année selon validation des acquis.</p>
+        </div>
+        <div class="niveau-card fade">
+            <div class="niveau-badge">Bac +3</div>
+            <h3>Masters & MBA</h3>
+            <p>Accès aux programmes Master sur dossier pour les titulaires d'une Licence ou équivalent dans une discipline compatible.</p>
+        </div>
+        <div class="niveau-card fade">
+            <div class="niveau-badge">Bac +5</div>
+            <h3>Doctorat</h3>
+            <p>Admission sur projet de recherche soumis à un jury. Réservé aux titulaires d'un Master 2 ou d'un diplôme d'ingénieur.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ETAPES -->
+<section style="background:#f8faff">
+    <div class="section-title center">
+        <span class="section-label">Procédure</span>
+        <h2>Comment candidater ?</h2>
+        <div class="underline"></div>
+        <p>Un processus simple en 4 étapes pour rejoindre UATM GASA FORMATION</p>
+    </div>
+    <div class="steps-grid">
+        <div class="step-card fade">
+            <div class="step-num">1</div>
+            <h3>Choisir sa filière</h3>
+            <p>Parcourez nos facultés et identifiez la filière qui correspond à votre profil et vos ambitions professionnelles.</p>
+        </div>
+        <div class="step-card fade">
+            <div class="step-num">2</div>
+            <h3>Préparer le dossier</h3>
+            <p>Rassemblez tous les documents requis selon le niveau d'entrée visé (voir liste ci-dessous).</p>
+        </div>
+        <div class="step-card fade">
+            <div class="step-num">3</div>
+            <h3>Soumettre la candidature</h3>
+            <p>Déposez votre dossier complet au secrétariat de l'université ou par voie postale avant la date limite.</p>
+        </div>
+        <div class="step-card fade">
+            <div class="step-num">4</div>
+            <h3>Entretien & résultats</h3>
+            <p>Les candidats présélectionnés seront convoqués pour un entretien. Les résultats sont communiqués sous 15 jours.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Dossier</span>
+        <h2>Documents requis</h2>
+        <div class="underline"></div>
+        <p>Constituez un dossier complet pour maximiser vos chances d'admission</p>
+    </div>
+    <div class="docs-list">
+        <div class="doc-item fade">
+            <div class="doc-icon">📄</div>
+            <div>
+                <h4>Formulaire de candidature</h4>
+                <p>À retirer au secrétariat ou à télécharger sur notre site. Dûment rempli et signé.</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">🎓</div>
+            <div>
+                <h4>Copies des diplômes</h4>
+                <p>Diplôme de Baccalauréat et tous diplômes universitaires obtenus, légalisés par une autorité compétente.</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">📊</div>
+            <div>
+                <h4>Relevés de notes</h4>
+                <p>Relevés officiels des 3 dernières années d'étude ou du cursus complet selon le niveau visé.</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">🪪</div>
+            <div>
+                <h4>Pièce d'identité</h4>
+                <p>Copie légalisée de la carte nationale d'identité ou du passeport en cours de validité.</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">📸</div>
+            <div>
+                <h4>Photos d'identité</h4>
+                <p>4 photos d'identité récentes sur fond blanc, format 4×4 cm.</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">✉️</div>
+            <div>
+                <h4>Lettre de motivation</h4>
+                <p>Une page expliquant votre parcours, vos motivations et votre projet professionnel.</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">📝</div>
+            <div>
+                <h4>Curriculum Vitae</h4>
+                <p>CV détaillé incluant expériences professionnelles, stages et compétences techniques (pour Master et Doctorat).</p>
+            </div>
+        </div>
+        <div class="doc-item fade">
+            <div class="doc-icon">💳</div>
+            <div>
+                <h4>Preuve de paiement</h4>
+                <p>Reçu de paiement des frais de dossier (non remboursables) : 5 000 FCFA.</p>
+            </div>
+        </div>
+    </div>
+    <div class="note-box">
+        <strong>📌 Remarque importante :</strong> Tout dossier incomplet sera automatiquement rejeté. Veillez à joindre tous les documents en copies légalisées. Les originaux seront demandés lors de l'inscription définitive.
+    </div>
+</section>
+
+<!-- FRAIS DE SCOLARITE -->
+<section style="background:#f8faff">
+    <div class="section-title center">
+        <span class="section-label">Coûts</span>
+        <h2>Frais de scolarité</h2>
+        <div class="underline"></div>
+        <p>Tarifs annuels par filière pour l'année académique 2026–2027</p>
+    </div>
+    <div style="overflow-x:auto;border-radius:12px;border:1px solid #e5e7eb;box-shadow:0 4px 20px rgba(0,0,0,0.05)">
+        <table class="frais-table">
+            <thead>
+                <tr>
+                    <th>Filière</th>
+                    <th>Niveau</th>
+                    <th>Durée</th>
+                    <th>Frais annuels</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Génie Logiciel</td><td>Licence</td><td>3 ans</td><td class="prix">450 000 FCFA</td></tr>
+                <tr><td>Cybersécurité</td><td>Licence Pro</td><td>3 ans</td><td class="prix">480 000 FCFA</td></tr>
+                <tr><td>Intelligence Artificielle</td><td>Master</td><td>2 ans</td><td class="prix">560 000 FCFA</td></tr>
+                <tr><td>Réseaux & Infrastructures</td><td>Licence</td><td>3 ans</td><td class="prix">430 000 FCFA</td></tr>
+                <tr><td>Technologies 5G & IoT</td><td>Master Spécialisé</td><td>2 ans</td><td class="prix">540 000 FCFA</td></tr>
+                <tr><td>Management Numérique</td><td>Licence</td><td>3 ans</td><td class="prix">410 000 FCFA</td></tr>
+                <tr><td>MBA Digital</td><td>Master</td><td>2 ans</td><td class="prix">580 000 FCFA</td></tr>
+                <tr><td>Administration Systèmes</td><td>BTS</td><td>2 ans</td><td class="prix">380 000 FCFA</td></tr>
+                <tr><td>Doctorat (toutes filières)</td><td>PhD</td><td>3 ans</td><td class="prix">620 000 FCFA</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="note-box" style="margin-top:24px">
+        <strong>💡 Facilités de paiement :</strong> Les frais peuvent être réglés en 2 ou 3 tranches sur l'année académique. Des bourses partielles sont disponibles pour les étudiants méritants. Contactez le service des admissions pour plus d'informations.
+    </div>
+</section>
+
+<!-- CONTACT ADMISSIONS -->
+<section>
+    <div class="section-title center">
+        <span class="section-label">Contact</span>
+        <h2>Service des Admissions</h2>
+        <div class="underline"></div>
+        <p>Notre équipe répond à toutes vos questions du lundi au vendredi, de 8h à 17h</p>
+    </div>
+    <div class="cards-grid" style="max-width:760px;margin:0 auto">
+        <div class="card fade" style="text-align:center">
+            <div class="card-icon" style="margin:0 auto 16px">📍</div>
+            <h3>Adresse</h3>
+            <p>Secrétariat principal, UATM GASA FORMATION<br>Cotonou, République du Bénin</p>
+        </div>
+        <div class="card fade" style="text-align:center">
+            <div class="card-icon" style="margin:0 auto 16px">📧</div>
+            <h3>Email</h3>
+            <p>admissions@uatmgasa.bj<br>Réponse sous 48h ouvrables</p>
+        </div>
+        <div class="card fade" style="text-align:center">
+            <div class="card-icon" style="margin:0 auto 16px">📅</div>
+            <h3>Date limite</h3>
+            <p>Dépôt des dossiers avant le<br><strong style="color:#2563eb">31 juillet 2026</strong></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <strong>UATM GASA FORMATION</strong> — Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
